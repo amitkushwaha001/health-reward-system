@@ -18,7 +18,7 @@ The project brings together a React web app, an Express REST API, and MongoDB. I
 
 
 ## Live Web page
- **Click here below**
+ **Click here**
   https://health-reward-frontend.onrender.com/
 ## Project description
 
